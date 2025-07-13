@@ -101,7 +101,7 @@ The exported JSON file contains an array of track objects with this structure:
 ## System Requirements
 
 - **Windows:** 10 or later  
-- **macOS:** 10.14 or later  
+- **macOS:** 10.14 or later - in future release
 - **Linux:** Ubuntu 18.04 or later (or equivalent)  
 - **RAM:** Minimum 4 GB  
 - **Disk:** Minimum 100 MB free space  
