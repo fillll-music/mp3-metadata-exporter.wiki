@@ -75,9 +75,9 @@ The exported JSON file contains an array of track objects with this structure:
     "title":    "There'll Come a Payday",
     "artist":   "Baby Billy Freeman",
     "album":    "There'll Come a Payday (Live at Zion's Landing)",
-    "genre":    ["Rock", "Alternative"],
+    "genre":    ["Church", "Gospel"],
     "year":     2023,
-    "duration": 180.5
+    "duration": 127
   }
 ]
 ```
